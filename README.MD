@@ -17,8 +17,8 @@ This project is part of Task 3 for Python Developer Internship. It demonstrates 
 
 1. Clone this repository:
 ```bash
-git clone <your-repo-url>
-cd news-headlines-scraper
+git clone https://github.com/KhalikKhan25/news_scraper
+cd news_scraper
 ```
 
 2. Install required packages:
@@ -214,6 +214,6 @@ This project is for educational purposes. Please respect website terms of servic
 
 ---
 
-**Author**: [Your Name]  
+**Author**: [Khalik Khan]  
 **Date**: August 2024  
 **Purpose**: Python Developer Internship - Task 3
